@@ -10,7 +10,7 @@ MotorsportReg" logo next to data you display.
 ## Install
 
 ```
-pip install "motorsportreg @ https://github.com/detroit-region-scca/motorsportreg-python/archive/refs/tags/v0.1.0.tar.gz"
+pip install motorsportreg
 ```
 
 ## A club's calendar (no sign-in)
@@ -104,3 +104,8 @@ MSR_LIVE=1 .venv/bin/pytest # also reads one real public calendar
 ```
 
 Contributions welcome. Tests never contain real people's data.
+
+## Release
+
+Set `__version__` in `src/motorsportreg/__init__.py`, then publish a GitHub release tagged `v` plus that version
+(for example `v0.1.1`). The `publish` workflow tests, builds and uploads it to PyPI.

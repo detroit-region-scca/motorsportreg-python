@@ -2,7 +2,7 @@
 
 Not made or endorsed by MotorsportReg. Use of their API is subject to their approval and terms.
 """
-__version__ = '0.1.0'
+__version__ = '0.1.1'
 
 from .auth import BasicAuth, OAuth1, authorize_url  # noqa: E402
 from .client import Client  # noqa: E402
