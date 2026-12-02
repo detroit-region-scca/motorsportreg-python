@@ -1,7 +1,7 @@
 # motorsportreg-python
 
 A small Python client for the [MotorsportReg](https://www.motorsportreg.com/) REST API. It uses only the
-standard library and runs on Python 3.9 and later.
+standard library and runs on Python 3.10 and later.
 
 This project is not made or endorsed by MotorsportReg. Use of their API is
 [subject to their approval and terms](https://api.motorsportreg.com/), including showing a "Powered by

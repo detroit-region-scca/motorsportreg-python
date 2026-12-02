@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "A small, dependency-free Python client for the MotorsportReg REST API"
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Detroit Region SCCA" }]
 keywords = ["motorsportreg", "msr", "scca", "motorsport", "autocross", "api", "client"]
 classifiers = [
